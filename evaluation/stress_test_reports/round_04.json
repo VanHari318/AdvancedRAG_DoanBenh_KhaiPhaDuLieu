@@ -1,0 +1,228 @@
+{
+  "round": 4,
+  "with_llm": true,
+  "note": "Kiem chung lai 4 ca LLM bi loi o Dot 3 sau khi va 4 bug (B12, I00-I99, num_ctx=4096, negation prompt)",
+  "passed": 4,
+  "total": 4,
+  "results": [
+    {
+      "id": "ST01",
+      "group": "A_colloquial",
+      "name": "Cúm đời thường (không nhắc tên bệnh)",
+      "query": "Cơ thể tôi nóng hừng hực từ tối qua, người đau nhức mình mẩy, hắt hơi sổ mũi và ho hắng suốt đêm",
+      "passed": true,
+      "failures": [],
+      "gated_refusal": false,
+      "expect_refusal": false,
+      "all_negated": false,
+      "positive_clauses": [
+        "Cơ thể tôi nóng hừng hực từ tối qua",
+        "người đau nhức mình mẩy",
+        "hắt hơi sổ mũi",
+        "ho hắng suốt đêm"
+      ],
+      "negated_clauses": [],
+      "top3": [
+        {
+          "disease_id": "J11.0",
+          "disease_name": "Cúm kèm viêm phổi, virus không được định danh",
+          "rerank_score": 0.3489,
+          "clinical_score": 0.5647,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        },
+        {
+          "disease_id": "J09",
+          "disease_name": "Cúm do virus đã được định danh",
+          "rerank_score": 0.3479,
+          "clinical_score": 0.5647,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        },
+        {
+          "disease_id": "J34.1",
+          "disease_name": "U nang và u nhày của mũi và xoang mũi",
+          "rerank_score": 0.3453,
+          "clinical_score": 0.6494,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        }
+      ],
+      "top3_ids": [
+        "J11.0",
+        "J09",
+        "J34.1"
+      ],
+      "top_score": 0.3489,
+      "faithfulness": 1.0,
+      "generation_ms": 123345.26,
+      "latency_ms": 136262.44,
+      "answer_text": "### Đối chiếu từng tài liệu & Trích dẫn nguyên văn:\n\n1. **Tài liệu #1 | ICD-10: J11.0**\n   - **Sốt cao đột ngột**: Người dùng xác nhận có (Mức độ tương quan lâm sàng: 90%, Trọng số: 0.90)\n   - **Đau mỏi cơ khớp**: Người dùng xác nhận có (Mức độ tương quan lâm sàng: 85%, Trọng số: 0.85)\n   - **Ho khan**: Người dùng xác nhận có (Mức độ tương quan lâm sàng: 75%, Trọng số: 0.75)\n   - **Đau đầu**: Không đề cập trong tài liệu\n\n2. **Tài liệu #2 | ICD-10: J09**\n   - **Sốt cao đột ngột**: Người dùng xác nhận có (Mức độ tương quan lâm sàng: 90%, Trọng số: 0.90)\n   - **Đau mỏi cơ khớp**: Người dùng xác nhận có (Mức độ tương quan lâm sàng: 85%, Trọng số: 0.85)\n   - **Ho khan**: Người dùng xác nhận có (Mức độ tương quan lâm sàng: 75%, Trọng số: 0.75)\n   - **Đau đầu**: Không đề cập trong tài liệu\n\n3. **Tài liệu #3 | ICD-10: J34.1**\n   - **Hắt hơi liên tục**: Người dùng xác nhận có (Mức độ tương quan lâm sàng: 85%, Trọng số: 0.85)\n   - **Nghẹt mũi**: Người dùng xác nhận có (Mức độ tương quan lâm sàng: 80%, Trọng số: 0.80)\n   - **Chảy nước mũi trong**: Không đề cập trong tài liệu\n   - **Ngứa mũi**: Không đề cập trong tài liệu\n\n### Kết luận chẩn đoán khả nghi nhất:\n- Mã ICD-10 phù hợp nhất: J11.0 (Cúm kèm viêm phổi, virus không được định danh)\n\n### Giới hạn thông tin & Câu hỏi sàng lọc tiếp theo:\n- Người dùng chưa xác nhận có ho khan và đau đầu.\n- Đề xuất các câu hỏi sàng lọc mới:\n  - Bạn có ho khan không?\n  - Bạn có đau đầu không?\n\n### Khuyến cáo an toàn y tế:\n- Kết quả chỉ mang tính tham khảo sàng lọc, cần thăm khám trực tiếp bác sĩ chuyên khoa để được chẩn đoán chính xác và điều trị kịp thời."
+    },
+    {
+      "id": "ST04",
+      "group": "A_colloquial",
+      "name": "Thiếu máu đời thường",
+      "query": "Dạo này da tôi xanh xao nhợt nhạt, hay mệt mỏi hoa mắt và tim đập nhanh mỗi khi leo cầu thang",
+      "passed": true,
+      "failures": [],
+      "gated_refusal": false,
+      "expect_refusal": false,
+      "all_negated": false,
+      "positive_clauses": [
+        "Dạo này da tôi xanh xao nhợt nhạt",
+        "hay mệt mỏi hoa mắt",
+        "tim đập nhanh mỗi khi leo cầu thang"
+      ],
+      "negated_clauses": [],
+      "top3": [
+        {
+          "disease_id": "D52",
+          "disease_name": "Thiếu máu do chế độ dinh dưỡng",
+          "rerank_score": 0.2806,
+          "clinical_score": 0.4211,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        },
+        {
+          "disease_id": "D50",
+          "disease_name": "Thiếu máu do thiếu sắt",
+          "rerank_score": 0.2791,
+          "clinical_score": 0.4211,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        },
+        {
+          "disease_id": "D53",
+          "disease_name": "Các thiếu máu dinh dưỡng khác",
+          "rerank_score": 0.2777,
+          "clinical_score": 0.4211,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        }
+      ],
+      "top3_ids": [
+        "D52",
+        "D50",
+        "D53"
+      ],
+      "top_score": 0.2806,
+      "faithfulness": 1.0,
+      "generation_ms": 110793.5,
+      "latency_ms": 112507.58,
+      "answer_text": "### Đối chiếu từng tài liệu & Trích dẫn nguyên văn:\n\n1. **Tài liệu #1 | Thiếu máu do chế độ dinh dưỡng (Mã ICD-10: D52)**\n   - **Da xanh xao niêm mạc nhợt**: Xác nhận có (Trọng số: 0.90)\n   - **Mệt mỏi hoa mắt chóng mặt**: Xác nhận có (Trọng số: 0.85)\n   - **Móng tay khô dễ gãy**: Không xác nhận (Trọng số: 0.75, bệnh nhân không gặp phải)\n   - **Nhịp tim nhanh khi gắng sức**: Không xác nhận (Trọng số: 未给出，病患未提及)\n\n2. **Tài liệu #2 | Thiếu máu do thiếu sắt (Mã ICD-10: D50)**\n   - **Da xanh xao niêm mạc nhợt**: Xác nhận có (Trọng số: 0.90)\n   - **Mệt mỏi hoa mắt chóng mặt**: Xác nhận có (Trọng số: 0.85)\n   - **Móng tay khô dễ gãy**: Không xác nhận (Trọng số: 0.75, bệnh nhân không gặp phải)\n   - **Nhịp tim nhanh khi gắng sức**: Xác nhận có (Trọng số: 未给出，病患提及)\n\n3. **Tài liệu #3 | Các thiếu máu dinh dưỡng khác (Mã ICD-10: D53)**\n   - **Da xanh xao niêm mạc nhợt**: Xác nhận có (Trọng số: 0.90)\n   - **Mệt mỏi hoa mắt chóng mặt**: Xác nhận có (Trọng số: 0.85)\n   - **Móng tay khô dễ gãy**: Không xác nhận (Trọng số: 0.75, bệnh nhân không gặp phải)\n   - **Nhịp tim nhanh khi gắng sức**: Xác nhận có (Trọng số: 未给出，病患提及)\n\n### Kết luận chẩn đoán khả nghi nhất:\n- Mã ICD-10 phù hợp nhất: D50 | Thiếu máu do thiếu sắt\n\n### Giới hạn thông tin & Câu hỏi sàng lọc tiếp theo:\n- Bạn có gặp phải các triệu chứng khác như: sưng chân, da khô, tóc yếu?\n- Bạn có ăn uống đủ chất dinh dưỡng hàng ngày không?\n\n### Khuyến cáo an toàn y tế:\n- Kết quả chỉ mang tính tham khảo. Vui lòng đến khám trực tiếp bác sĩ chuyên khoa để được chẩn đoán chính xác và điều trị kịp thời."
+    },
+    {
+      "id": "ST06",
+      "group": "B_negation",
+      "name": "Đau đầu vùng chẩm nhưng KHÔNG sốt, KHÔNG ho, KHÔNG buồn nôn",
+      "query": "tôi bị đau đầu vùng chẩm, chóng mặt nhưng không sốt, không ho, không buồn nôn",
+      "passed": true,
+      "failures": [],
+      "gated_refusal": false,
+      "expect_refusal": false,
+      "all_negated": false,
+      "positive_clauses": [
+        "tôi bị đau đầu vùng chẩm",
+        "chóng mặt"
+      ],
+      "negated_clauses": [
+        "sốt",
+        "ho",
+        "buồn nôn"
+      ],
+      "top3": [
+        {
+          "disease_id": "I15",
+          "disease_name": "Tăng huyết áp thứ phát",
+          "rerank_score": 0.3785,
+          "clinical_score": 0.4926,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        },
+        {
+          "disease_id": "I11",
+          "disease_name": "Bệnh tim do tăng huyết áp",
+          "rerank_score": 0.3656,
+          "clinical_score": 0.4926,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        },
+        {
+          "disease_id": "I10",
+          "disease_name": "Bệnh lý tăng huyết áp",
+          "rerank_score": 0.3592,
+          "clinical_score": 0.4926,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        }
+      ],
+      "top3_ids": [
+        "I15",
+        "I11",
+        "I10"
+      ],
+      "top_score": 0.3785,
+      "faithfulness": 1.0,
+      "generation_ms": 94830.52,
+      "latency_ms": 95543.34,
+      "answer_text": "### Đối chiếu từng tài liệu & Trích dẫn nguyên văn:\n\n- **Tài liệu #1 | Tăng huyết áp thứ phát (I15):**\n  - Triệu chứng XÁC NHẬN CÓ: \n    - Nhức đầu vùng chẩm (Trọng số: 0.88)\n    - Hoa mắt chóng mặt (Trọng số: 0.85)\n  - **Triệu chứng loại trừ:** \n    - Sốt; ho; buồn nôn\n\n- **Tài liệu #2 | Bệnh tim do tăng huyết áp (I11):**\n  - Triệu chứng XÁC NHẬN CÓ:\n    - Nhức đầu vùng chẩm (Trọng số: 0.88)\n    - Hoa mắt chóng mặt (Trọng số: 0.85)\n  - **Triệu chứng loại trừ:** \n    - Sốt; ho; buồn nôn\n\n- **Tài liệu #3 | Bệnh lý tăng huyết áp (I10):**\n  - Triệu chứng XÁC NHẬN CÓ:\n    - Nhức đầu vùng chẩm (Trọng số: 0.88)\n    - Hoa mắt chóng mặt (Trọng số: 0.85)\n  - **Triệu chứng loại trừ:** \n    - Sốt; ho; buồn nôn\n\n### Kết luận chẩn đoán khả nghi nhất:\n\n- Mã ICD-10 phù hợp nhất: **I15 | Tăng huyết áp thứ phát**\n\n### Giới hạn thông tin & Câu hỏi sàng lọc tiếp theo:\n\n- Triệu chứng còn thiếu: \n  - Có dấu hiệu khác về tăng huyết áp không?\n  \n- Đề xuất câu hỏi sàng lọc mới:\n  1. Bạn có cảm thấy mệt mỏi, chóng mặt khi đứng lên nhanh không?\n  2. Bạn có gặp khó khăn trong việc tập thể dục hoặc vận động mạnh không?\n  3. Có dấu hiệu khác về sức khỏe mà bạn muốn chia sẻ không?\n\n### Khuyến cáo an toàn y tế:\n\n- Kết quả chỉ mang tính tham khảo sàng lọc, cần thăm khám trực tiếp bác sĩ chuyên khoa để được tư vấn và điều trị phù hợp."
+    },
+    {
+      "id": "ST15",
+      "group": "D_noise_multiturn",
+      "name": "Hội thoại 2 lượt kèm phủ định bổ sung",
+      "query": "tôi bị đau bụng trên âm ỉ, buồn nôn; tôi không sốt, không tiêu chảy, chỉ hay ợ hơi khó tiêu",
+      "passed": true,
+      "failures": [],
+      "gated_refusal": false,
+      "expect_refusal": false,
+      "all_negated": false,
+      "positive_clauses": [
+        "tôi bị đau bụng trên âm ỉ",
+        "buồn nôn",
+        "chỉ hay ợ hơi khó tiêu"
+      ],
+      "negated_clauses": [
+        "sốt",
+        "tiêu chảy"
+      ],
+      "top3": [
+        {
+          "disease_id": "K29.2",
+          "disease_name": "Viêm dạ dày do rượu",
+          "rerank_score": 0.4324,
+          "clinical_score": 0.7401,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        },
+        {
+          "disease_id": "K29",
+          "disease_name": "Viêm dạ dày và tá tràng",
+          "rerank_score": 0.4254,
+          "clinical_score": 0.5592,
+          "title_score": 0.0,
+          "negation_penalty": 0.0622
+        },
+        {
+          "disease_id": "K44.0",
+          "disease_name": "Thoát vị hoành có tắc, không hoại tử",
+          "rerank_score": 0.4218,
+          "clinical_score": 0.6832,
+          "title_score": 0.0,
+          "negation_penalty": 0.0
+        }
+      ],
+      "top3_ids": [
+        "K29.2",
+        "K29",
+        "K44.0"
+      ],
+      "top_score": 0.4324,
+      "faithfulness": 1.0,
+      "generation_ms": 82989.41,
+      "latency_ms": 83500.16,
+      "answer_text": "1. **Đối chiếu từng tài liệu & Trích dẫn nguyên văn:**\n\n   - **Tài liệu #1 (Viêm dạ dày do rượu):**\n     - Triệu chứng bệnh nhân XÁCNHẬN CÓ khớp với tài liệu:\n       - Đau thượng vị (Trọng số: 0.90)\n     - Triệu chứng bệnh nhân KHÔNG CÓ (phủ định):\n       - Buồn nôn\n       - Nôn mửa\n\n   - **Tài liệu #2 (Viêm dạ dày và tá tràng):**\n     - Triệu chứng bệnh nhân XÁCNHẬN CÓ khớp với tài liệu:\n       - Đau thượng vị (Trọng số: 0.90)\n     - Triệu chứng bệnh nhân KHÔNG CÓ (phủ định):\n       - Khó tiêu\n       - Buồn nôn\n\n   - **Tài liệu #3 (Thoát vị hoành có tắc, không hoại tử):**\n     - Triệu chứng bệnh nhân XÁCNHẬN CÓ khớp với tài liệu:\n       - Đau thượng vị (Trọng số: 0.85)\n     - Triệu chứng bệnh nhân KHÔNG CÓ (phủ định):\n       - Khó nuốt\n       - Buồn nôn\n\n2. **Kết luận chẩn đoán khả nghi nhất:**\n\n   Mã ICD-10 phù hợp nhất dựa trên triệu chứng là K29 (Viêm dạ dày và tá tràng).\n\n3. **Giới hạn thông tin & Câu hỏi sàng lọc tiếp theo:**\n\n   Triệu chứng còn thiếu:\n   - Nôn mửa\n   - Khó tiêu\n\n   Đề xuất câu hỏi sàng lọc mới:\n   1. Bạn có nôn mửa không?\n   2. Bạn có khó tiêu, chướng bụng sau khi ăn không?\n\n4. **Khuyến cáo an toàn y tế:**\n\n   Kết quả chỉ mang tính tham khảo sàng lọc, cần thăm khám trực tiếp bác sĩ chuyên khoa để được chẩn đoán chính xác và điều trị kịp thời."
+    }
+  ]
+}

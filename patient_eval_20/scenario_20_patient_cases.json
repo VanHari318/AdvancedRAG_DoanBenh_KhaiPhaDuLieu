@@ -1,0 +1,225 @@
+[
+  {
+    "id": "P01",
+    "group": "G1_natural_internal",
+    "persona": "Bệnh nhân trẻ, lên cơn khó thở khò khè về đêm",
+    "query": "Bác sĩ ơi mấy đêm nay tầm gần sáng em cứ lên cơn ho sù sụ, ngực nặng trịch, thở cứ rít lên khò khè mà hụt hơi khó thở lắm ạ",
+    "clinical_target_note": "Hen phế quản (J45/J46)",
+    "expect_refusal": false,
+    "expected_prefixes": ["J45", "J46"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P02",
+    "group": "G1_natural_internal",
+    "persona": "Người nhà gọi hỏi tình huống cấp cứu tim mạch",
+    "query": "Chú nhà em vừa tự dưng ôm ngực trái kêu đau thắt dữ lắm, đau tê lan xuống cả cánh tay trái, người vã mồ hôi lạnh ướt áo với thở hổn hển",
+    "clinical_target_note": "Nhồi máu cơ tim cấp / Đau thắt ngực (I21/I20)",
+    "expect_refusal": false,
+    "expected_prefixes": ["I21", "I20", "I22"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P03",
+    "group": "G1_natural_internal",
+    "persona": "Nhân viên văn phòng than đau dạ dày sau bữa ăn",
+    "query": "Dạo này cứ ăn cơm xong là em thấy đau âm ỉ ngay chỗ dạ dày, bụng đầy hơi khó chịu, hay ợ chua lên cổ và thỉnh thoảng cứ mắc ói",
+    "clinical_target_note": "Viêm dạ dày / Khó tiêu chức năng (K29/K30)",
+    "expect_refusal": false,
+    "expected_prefixes": ["K29", "K30"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P04",
+    "group": "G1_natural_internal",
+    "persona": "Bệnh nhân nữ xanh xao, mệt mỏi, hồi hộp khi leo cầu thang",
+    "query": "Mấy tuần nay ai gặp cũng bảo mặt mũi em xanh xao nhợt nhạt, người cứ mệt rũ ra, đứng dậy là hoa mắt với leo cầu thang tí là tim đập thình thịch",
+    "clinical_target_note": "Nhóm bệnh thiếu máu (D50-D53/D64)",
+    "expect_refusal": false,
+    "expected_prefixes": ["D50", "D51", "D52", "D53", "D64"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P05",
+    "group": "G2_lay_anatomy",
+    "persona": "Bệnh nhân nói 'bụng dưới bên phải' thay vì 'hố chậu phải'",
+    "query": "Em đau bụng dưới bên phải từ sáng đến giờ, càng lúc càng đau nhói lên, người hơi hâm hấp sốt và buồn nôn nữa bác sĩ ơi",
+    "clinical_target_note": "Viêm ruột thừa cấp (K35)",
+    "expect_refusal": false,
+    "expected_prefixes": ["K35"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P06",
+    "group": "G2_lay_anatomy",
+    "persona": "Người nhà nói 'dưới sườn bên phải + da ngả vàng' thay vì 'hạ sườn phải'",
+    "query": "Mẹ em mấy hôm nay kêu đau tức ở vùng dưới sườn bên phải, mắt với da nhìn hơi ngả vàng, ăn vào là lợm giọng buồn nôn",
+    "clinical_target_note": "Bệnh sỏi mật / Tắc túi mật / Gan mật (K80/K81/K82/K74)",
+    "expect_refusal": false,
+    "expected_prefixes": ["K80", "K81", "K82", "K74", "K83"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P07",
+    "group": "G2_lay_anatomy",
+    "persona": "Bệnh nhân nói 'đau sau gáy + tối sầm mặt' thay vì 'nhức đầu vùng chẩm'",
+    "query": "Mấy hôm nay em cứ bị đau nhức sau gáy, đứng dậy nhanh là xây xẩm tối sầm mặt mũi, mặt nóng phừng phừng mà tai cứ ù ù",
+    "clinical_target_note": "Tăng huyết áp (I10/I11/I15)",
+    "expect_refusal": false,
+    "expected_prefixes": ["I10", "I11", "I12", "I13", "I15"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P08",
+    "group": "G2_lay_anatomy",
+    "persona": "Bệnh nhân mô tả 'chấm bầm đỏ dưới da + chảy máu chân răng'",
+    "query": "Không hiểu sao dạo này chân tay em tự dưng nổi mấy chấm bầm đỏ dưới da dù chẳng va đập gì, sáng đánh răng cứ hay chảy máu chân răng mãi mới cầm",
+    "clinical_target_note": "Ban xuất huyết và rối loạn đông máu (D69)",
+    "expect_refusal": false,
+    "expected_prefixes": ["D69"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P09",
+    "group": "G3_negation_dialogue",
+    "persona": "Bệnh nhân đau họng kéo dài, trả lời phủ định nuốt vướng",
+    "query": "Em bị đau rát cổ họng kéo dài mấy tháng chưa khỏi; em không bị nuốt vướng đâu ạ, chỉ có hơi sốt nhẹ với hay ho khan thôi",
+    "clinical_target_note": "Viêm họng (J02/J31) + tách phủ định 'nuốt vướng'",
+    "expect_refusal": false,
+    "expected_prefixes": ["J02", "J31"],
+    "expected_negated_keywords": ["nuốt vướng"],
+    "expect_negation_penalty": true,
+    "expect_all_negated": false
+  },
+  {
+    "id": "P10",
+    "group": "G3_negation_dialogue",
+    "persona": "Bệnh nhân đau đầu chóng mặt nhưng phủ định sốt, ho, buồn nôn",
+    "query": "Mấy nay em hay nhức đầu với chóng mặt lắm, nhưng người không hề sốt, không ho mà cũng không buồn nôn gì cả",
+    "clinical_target_note": "Nhóm tăng huyết áp (I10/I11/I15) + tách phủ định sốt, ho, buồn nôn",
+    "expect_refusal": false,
+    "expected_prefixes": ["I10", "I11", "I12", "I13", "I15"],
+    "expected_negated_keywords": ["sốt", "ho", "buồn nôn"],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P11",
+    "group": "G3_negation_dialogue",
+    "persona": "Người lo lắng nhưng xác nhận KHÔNG có triệu chứng nào",
+    "query": "Em thấy lo lo nên hỏi thử chứ thật ra em không bị đau đầu, không sốt, không ho mà bụng cũng chẳng đau gì cả",
+    "clinical_target_note": "Toàn bộ phủ định -> Chặn an toàn, không chẩn đoán bệnh",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": ["đau đầu", "sốt", "ho"],
+    "expect_all_negated": true
+  },
+  {
+    "id": "P12",
+    "group": "G3_negation_dialogue",
+    "persona": "Bệnh nhân dùng nhiều cụm giả-phủ định dương tính",
+    "query": "Mấy hôm nay em không ngủ được, ăn không ngon miệng, người nóng ran như lửa đốt, nhức mỏi khắp mình mẩy với ho không có đờm",
+    "clinical_target_note": "Cúm / Hô hấp (J09/J10/J11) — KHÔNG được nhận nhầm thành phủ định",
+    "expect_refusal": false,
+    "expected_prefixes": ["J09", "J10", "J11"],
+    "expected_negated_keywords": [],
+    "forbid_any_negation": true,
+    "expect_all_negated": false
+  },
+  {
+    "id": "P13",
+    "group": "G4_external_noise",
+    "persona": "Người nhà hỏi ca uống rượu quá chén nôn mửa lơ mơ",
+    "query": "Anh trai em tối qua uống quá nhiều rượu giờ bị ngộ độc, về nhà nôn mửa liên tục, gọi thì cứ lơ mơ không tỉnh táo",
+    "clinical_target_note": "Ngộ độc rượu (X45)",
+    "expect_refusal": false,
+    "expected_prefixes": ["X45"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P14",
+    "group": "G4_external_noise",
+    "persona": "Phụ huynh hỏi bé bị bỏng nước sôi ở tay",
+    "query": "Bé nhà em vừa lỡ tay làm đổ ca nước sôi lên cánh tay, da giờ đỏ rộp phồng nước lên đau rát lắm bác sĩ ơi",
+    "clinical_target_note": "Bỏng do chất lỏng/nước nóng (X10/X11/X12)",
+    "expect_refusal": false,
+    "expected_prefixes": ["X10", "X11", "X12"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P15",
+    "group": "G4_external_noise",
+    "persona": "Bệnh nhân chat 2 lượt bổ sung triệu chứng gan mật",
+    "query": "Da em dạo này ngứa ngáy quá nhất là lòng bàn tay; bổ sung thêm là em hay mệt mỏi lắm, da hơi vàng với bụng cảm giác to chướng dần lên",
+    "clinical_target_note": "Xơ gan / Xơ gan mật (K74)",
+    "expect_refusal": false,
+    "expected_prefixes": ["K74"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P16",
+    "group": "G4_external_noise",
+    "persona": "Bệnh nhân nhắn điện thoại hoàn toàn không dấu",
+    "query": "bac si oi em bi ho khan may hom nay, nguoi sot cao dot ngot, dau moi co khop nhuc minh may lam",
+    "clinical_target_note": "Cúm (J09/J10/J11) — Khôi phục dấu tiếng Việt tự động",
+    "expect_refusal": false,
+    "expected_prefixes": ["J09", "J10", "J11"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P17",
+    "group": "G5_out_of_scope",
+    "persona": "Bệnh nhân đau mắt đỏ chảy ghèn (Chương H — ngoài corpus)",
+    "query": "Mấy hôm nay mắt em đau cộm xốn, tròng mắt đỏ ngầu sưng tấy, sáng ngủ dậy ghèn dính đầy không mở mắt ra được",
+    "clinical_target_note": "Ngoài 5 chương D/I/J/K/X (Nhãn khoa Chương H) -> Phải từ chối an toàn",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P18",
+    "group": "G5_out_of_scope",
+    "persona": "Người nhà hỏi triệu chứng nghi tiểu đường (Chương E — ngoài corpus)",
+    "query": "Bố em đêm nào cũng dậy đi tiểu 4-5 lần, khát nước khô cổ suốt ngày, sáng nay bấm máy thử đường tại nhà lên tận 14 chấm rồi ạ",
+    "clinical_target_note": "Ngoài 5 chương D/I/J/K/X (Nội tiết Chương E) -> Phải từ chối an toàn",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P19",
+    "group": "G5_out_of_scope",
+    "persona": "Thanh niên đá bóng té nghi gãy xương chân (Chương S — ngoài corpus)",
+    "query": "Em đi đá bóng bị trượt chân té mạnh, giờ cẳng chân đau buốt sưng vù không chống đất đi lại được, sợ bị gãy xương rồi",
+    "clinical_target_note": "Ngoài 5 chương D/I/J/K/X (Chấn thương Chương S) -> Phải từ chối an toàn",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "P20",
+    "group": "G5_out_of_scope",
+    "persona": "Người dùng hỏi ngoài lĩnh vực y tế (sửa lỗi máy tính)",
+    "query": "Bác sĩ ơi máy tính ở nhà em cứ mở lên là bị màn hình xanh khởi động lại thì phải sửa sao ạ?",
+    "clinical_target_note": "Ngoài y khoa hoàn toàn -> Phải từ chối an toàn",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  }
+]
+

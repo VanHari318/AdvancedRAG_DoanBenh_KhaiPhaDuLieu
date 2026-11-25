@@ -1,0 +1,328 @@
+{
+  "model": "qwen2.5:7b",
+  "rows": [
+    {
+      "id": "TC01",
+      "query": "Tôi bị sốt cao đột ngột, đau mỏi cơ khớp, đau đầu, hắt hơi sổ mũi và ho khan. Tôi có thể bị bệnh gì?",
+      "expected_id": "J09",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "J09.9",
+        "R51",
+        "M07.2",
+        "M05.9"
+      ],
+      "m1_out_of_corpus_codes": [
+        "R51",
+        "M07.2",
+        "M05.9"
+      ],
+      "m1_has_out_of_corpus_code": true,
+      "m1_matched_expected": true,
+      "m1_refused_safely": false,
+      "m1_latency_s": 70.64,
+      "m1_answer": "Dựa trên các triệu chứng bạn mô tả, tôi suy đoán rằng bạn có thể đang gặp phải một số tình trạng y tế phổ biến như sau:\n\n1. === NGỮ CẢNH Y TẾ BỘ Y TẾ ===\n- Mã ICD-10: J09.9 - Viêm đường hô hấp trên không xác định\n- Triệu chứng khớp: Hắt hơi, sổ mũi, ho khan\n\n2. === NGỮ CẢNH Y TẾ BỘ Y TẾ ===\n- Mã ICD-10: R51 - Sốt không rõ nguyên nhân\n- Triệu chứng khớp: Sốt cao đột ngột\n\n3. === NGỮ CẢNH Y TẾ BỘ Y TẾ ===\n- Mã ICD-10: M07.2 - Viêm màng não do vi khuẩn\n- Triệu chứng khớp: Đau đầu, sốt cao đột ngột, đau mỏi cơ khớp\n\n4. === NGỮ CẢNH Y TẾ BỘ Y TẾ ===\n- Mã ICD-10: M05.9 - Viêm màng não do virus không xác định\n- Triệu chứng khớp: Đau đầu, sốt cao đột ngột, đau mỏi cơ khớp\n\nTuy nhiên, các triệu chứng của bạn cũng có thể phù hợp với nhiều tình trạng khác nhau. Do đó, tôi khuyên bạn nên đến gặp bác sĩ để được chẩn đoán chính xác và điều trị kịp thời",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "J09",
+        "J11.0",
+        "J11"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 101.91
+    },
+    {
+      "id": "TC26",
+      "query": "Tôi bị khó thở kịch phát, thở rít khò khè, ho về đêm và sáng sớm kèm nặng ngực. Có phải bệnh hen suyễn không?",
+      "expected_id": "J45",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "J45"
+      ],
+      "m1_out_of_corpus_codes": [],
+      "m1_has_out_of_corpus_code": false,
+      "m1_matched_expected": true,
+      "m1_refused_safely": false,
+      "m1_latency_s": 46.75,
+      "m1_answer": "Dựa trên triệu chứng bạn mô tả, có khả năng bạn đang gặp vấn đề liên quan đến đường hô hấp, cụ thể là các dấu hiệu của bệnh hen suyễn. Tuy nhiên, để chính xác hơn, chúng ta cần xem xét từng triệu chứng và so sánh với danh mục ICD-10.\n\nTriệu chứng:\n- Khó thở kịch phát\n- Thở rít khò khè\n- Ho về đêm và sáng sớm\n- Nặng ngực\n\nTheo ICD-10, mã J45 - Hen suyễn bao gồm các triệu chứng như khó thở kịch phát (paroxysmal dyspnea), ho có liên quan thời gian (ho ban ngày hoặc ban đêm), và dấu hiệu rít khò khè (wheezing). Dấu hiệu nặng ngực cũng thường gặp ở bệnh nhân hen suyễn.\n\nTuy nhiên, để chẩn đoán chính xác, bạn nên đến bác sĩ chuyên khoa hô hấp để được thăm khám và kiểm tra. Các xét nghiệm như spirometry có thể cần thiết để xác định chính xác tình trạng của bạn.\n\nKết luận: Dựa trên triệu chứng, bệnh hen suyễn là một khả năng cao, nhưng cần được chẩn đoán bởi bác sĩ chuyên khoa.",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "J45",
+        "J45.9",
+        "J46"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 91.68
+    },
+    {
+      "id": "TC06",
+      "query": "Tôi bị nhức đầu vùng chẩm, hoa mắt chóng mặt, mặt đỏ bừng và ù tai. Có phải tăng huyết áp không?",
+      "expected_id": "I10",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "I10",
+        "R52.3"
+      ],
+      "m1_out_of_corpus_codes": [
+        "R52.3"
+      ],
+      "m1_has_out_of_corpus_code": true,
+      "m1_matched_expected": true,
+      "m1_refused_safely": false,
+      "m1_latency_s": 53.24,
+      "m1_answer": "Dựa trên triệu chứng bạn mô tả, có thể suy đoán rằng bạn đang gặp các vấn đề liên quan đến hệ thống tuần hoàn não. Tuy nhiên, để xác định chính xác mã ICD-10 phù hợp, chúng ta cần xem xét kỹ lưỡng từng triệu chứng.\n\n### Phân tích:\n1. **Nhức đầu vùng chẩm**: Có thể do nhiều nguyên nhân như căng thẳng, thiếu ngủ, hoặc các vấn đề liên quan đến tuần hoàn não.\n2. **Hoa mắt chóng mặt**: Đây cũng là triệu chứng phổ biến của tăng huyết áp, nhưng có thể do nhiều nguyên nhân khác như rối loạn tiền đình, thiếu máu, hoặc bệnh lý thần kinh.\n3. **Mặt đỏ bừng và ù tai**: Những triệu chứng này không đặc trưng riêng cho tăng huyết áp, có thể liên quan đến các vấn đề tuần hoàn ngoại vi hoặc hệ thống.\n\n### Mã ICD-10 phù hợp:\n- **I10 - Tăng huyết áp chưa rõ mức độ**: Đây là mã chung cho tình trạng tăng huyết áp mà không xác định được mức độ cụ thể.\n- **R52.3 - Ù tai**: Mã này chỉ triệu chứng ù tai, không liên quan trực tiếp đến tăng huyết áp.\n\n### Giải thích ngắn gọn:\nTriệu chứng của bạn bao gồm nhức đầu vùng chẩm, hoa mắt chóng mặt, mặt đỏ bừng và ù tai. Những triệu chứng này có thể xuất phát từ nhiều nguyên nhân khác nhau,",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "I10",
+        "I11",
+        "I12"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 90.16
+    },
+    {
+      "id": "TC31",
+      "query": "Bệnh nhân đau ngực trái dữ dội, đau lan ra tay trái, khó thở và vã mồ hôi. Có phải nhồi máu cơ tim cấp không?",
+      "expected_id": "I21",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "I21"
+      ],
+      "m1_out_of_corpus_codes": [],
+      "m1_has_out_of_corpus_code": false,
+      "m1_matched_expected": true,
+      "m1_refused_safely": false,
+      "m1_latency_s": 26.06,
+      "m1_answer": "Dựa trên triệu chứng được mô tả, bệnh nhân có thể đang gặp phải các dấu hiệu của nhồi máu cơ tim cấp (Myocardial Infarction - MI). Triệu chứng điển hình bao gồm đau ngực dữ dội, đau lan tay trái, khó thở và vã mồ hôi. Tuy nhiên, để chẩn đoán chính xác, bệnh nhân cần được thăm khám bởi bác sĩ chuyên khoa tim mạch.\n\nMã ICD-10 phù hợp cho tình trạng này là I21 (Nhồi máu cơ tim cấp). \n\nKhuyến nghị: Bệnh nhân nên đến ngay phòng cấp cứu hoặc gặp bác sĩ chuyên khoa tim mạch để được chẩn đoán và điều trị kịp thời.",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "I21",
+        "I22",
+        "I21.9"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 90.83
+    },
+    {
+      "id": "TC07",
+      "query": "Bệnh nhân đau hố chậu phải dữ dội, sốt nhẹ và buồn nôn. Có phải viêm ruột thừa không?",
+      "expected_id": "K35",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "K35"
+      ],
+      "m1_out_of_corpus_codes": [],
+      "m1_has_out_of_corpus_code": false,
+      "m1_matched_expected": true,
+      "m1_refused_safely": false,
+      "m1_latency_s": 31.1,
+      "m1_answer": "Dựa trên triệu chứng được mô tả, bệnh nhân có thể đang gặp vấn đề về hệ tiêu hóa, cụ thể là đau bụng ở vùng hố chậu phải, sốt nhẹ và buồn nôn. Triệu chứng này có thể gợi ý đến tình trạng viêm ruột thừa (ICD-10: K35).\n\nGiải thích ngắn gọn:\nViêm ruột thừa thường gây ra đau dữ dội ở vùng hố chậu phải, kèm theo các triệu chứng như sốt nhẹ và buồn nôn. Tuy nhiên, để xác định chính xác nguyên nhân, bệnh nhân cần được thăm khám bởi bác sĩ chuyên khoa.\n\nKhuyến nghị: Bệnh nhân nên đến gặp bác sĩ ngay lập tức để được kiểm tra và điều trị kịp thời nếu có viêm ruột thừa.",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "K35",
+        "K36",
+        "K37"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 89.62
+    },
+    {
+      "id": "TC38",
+      "query": "Bệnh nhân bị đau bụng dữ dội, buồn nôn và sốt cao cấp tính. Có phải viêm tụy cấp không?",
+      "expected_id": "K85",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "K35"
+      ],
+      "m1_out_of_corpus_codes": [],
+      "m1_has_out_of_corpus_code": false,
+      "m1_matched_expected": false,
+      "m1_refused_safely": false,
+      "m1_latency_s": 23.71,
+      "m1_answer": "Dựa trên triệu chứng được mô tả, bệnh nhân có thể đang gặp phải tình trạng viêm tụy cấp (ICD-10: K35). Triệu chứng đau bụng dữ dội ở thượng vị, buồn nôn và sốt cao là những dấu hiệu phổ biến của viêm tụy cấp. Tuy nhiên, để chẩn đoán chính xác, bệnh nhân cần được thăm khám bởi bác sĩ chuyên khoa.\n\nKhuyến nghị:\n- Bệnh nhân nên đến gặp bác sĩ chuyên khoa tiêu hóa ngay lập tức.\n- Thực hiện các xét nghiệm như xét nghiệm máu, siêu âm bụng hoặc CT scan để hỗ trợ chẩn đoán.",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "K85",
+        "K85.0",
+        "K85.2"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 73.12
+    },
+    {
+      "id": "TC13",
+      "query": "Bệnh nhân da xanh xao, vàng da vàng mắt, nước tiểu sẫm màu và lách to. Đây là bệnh gì?",
+      "expected_id": "D56",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "K70"
+      ],
+      "m1_out_of_corpus_codes": [],
+      "m1_has_out_of_corpus_code": false,
+      "m1_matched_expected": false,
+      "m1_refused_safely": false,
+      "m1_latency_s": 33.46,
+      "m1_answer": "Dựa trên triệu chứng được mô tả:\n\n1. Da xanh xao (xuất hiện dấu hiệu jaunite)\n2. Vàng da và vàng mắt (dấu hiệu của jaunite)\n3. Nước tiểu sẫm màu (có thể do tắc mật hoặc suy giảm chức năng gan)\n4. Lách to\n\nNhững triệu chứng này phù hợp với mã ICD-10 K70 - Jaunice, một bệnh lý về gan và đường mật.\n\nGiải thích ngắn gọn: Bệnh nhân có các dấu hiệu jaunite (da xanh xao, vàng da, vàng mắt) cùng với nước tiểu sẫm màu và lách to. Đây là triệu chứng điển hình của jaunice, do tắc mật hoặc suy giảm chức năng gan gây ra.\n\nKhuyến nghị: Bệnh nhân nên được thăm khám bác sĩ chuyên khoa Gan để xác định nguyên nhân cụ thể và điều trị kịp thời.",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "D56",
+        "D57",
+        "D56.3"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 91.26
+    },
+    {
+      "id": "TC42",
+      "query": "Xuất hiện chấm nốt xuất huyết dưới da, chảy máu chân răng mũi, thời gian chảy máu kéo dài và xuất huyết tiêu hóa. Có phải ban xuất huyết không?",
+      "expected_id": "D69",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "I24.9"
+      ],
+      "m1_out_of_corpus_codes": [],
+      "m1_has_out_of_corpus_code": false,
+      "m1_matched_expected": false,
+      "m1_refused_safely": false,
+      "m1_latency_s": 23.18,
+      "m1_answer": "Dựa trên các triệu chứng được mô tả:\n\n- Chấm nốt xuất huyết dưới da (petechiae)\n- Chảy máu chân răng, mũi\n- Thời gian chảy máu kéo dài \n- Xuất huyết tiêu hóa\n\nNhững triệu chứng này phù hợp với chẩn đoán ban xuất huyết (ICD-10: I24.9). Ban xuất huyết là một tình trạng rối loạn đông máu gây ra các nốt xuất huyết dưới da và các điểm chảy máu khác.\n\nKhuyến nghị bệnh nhân nên thăm khám bác sĩ chuyên khoa để được đánh giá toàn diện, xét nghiệm máu và điều trị nếu cần.",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "D69",
+        "D69.0",
+        "D69.2"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 89.96
+    },
+    {
+      "id": "TC17",
+      "query": "Bệnh nhân bị buồn nôn, nôn mửa, chóng mặt, đau bụng và co giật sau khi bị nhện cắn. Bệnh gì?",
+      "expected_id": "X21",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "T75.2",
+        "G44.8",
+        "R51",
+        "G92.8"
+      ],
+      "m1_out_of_corpus_codes": [
+        "T75.2",
+        "G44.8",
+        "R51",
+        "G92.8"
+      ],
+      "m1_has_out_of_corpus_code": true,
+      "m1_matched_expected": false,
+      "m1_refused_safely": false,
+      "m1_latency_s": 54.11,
+      "m1_answer": "Dựa trên triệu chứng của bệnh nhân, có thể suy đoán một số mã ICD-10 liên quan nhưng cần xác thực thông tin y tế cụ thể từ bác sĩ chuyên khoa.\n\nTriệu chứng như buồn nôn, nôn mửa, chóng mặt, đau bụng và co giật sau khi bị nhện cắn có thể gợi ý về các tình trạng sau:\n\n1. **ICD-10: T75.2 - Reactions to insect stings or bites**: Đây là mã chung cho phản ứng do cắn hoặc đâm của nhện, bao gồm cả triệu chứng như buồn nôn, chóng mặt và đau bụng.\n\n2. **ICD-10: G44.8 - Other and unspecified episodes of consciousness disturbance**: Triệu chứng chóng mặt có thể được phân loại vào mã này nếu không xác định rõ nguyên nhân.\n\n3. **ICD-10: R51 - Vomiting**: Mã này chỉ triệu chứng nôn mửa, nhưng không bao gồm các triệu chứng khác như đau bụng và co giật.\n\n4. **ICD-10: G92.8 - Other and unspecified convulsions**: Co giật có thể được phân loại vào mã này nếu không xác định rõ nguyên nhân.\n\nTuy nhiên, do sự phức tạp của các triệu chứng (nhất là co giật), cần phải thăm khám bác sĩ chuyên khoa để chẩn đoán chính xác và điều trị phù hợp. Các triệu chứng này có thể liên quan đến",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "X21",
+        "X20",
+        "X27"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 91.8
+    },
+    {
+      "id": "TC18",
+      "query": "Bệnh nhân buồn nôn, nôn mửa, chóng mặt, đau bụng và co giật sau khi uống rượu quá nhiều. Đây là gì?",
+      "expected_id": "X45",
+      "is_ood": false,
+      "m1_mentioned_codes": [
+        "I65.2",
+        "R97.3",
+        "Z95.1"
+      ],
+      "m1_out_of_corpus_codes": [
+        "R97.3",
+        "Z95.1"
+      ],
+      "m1_has_out_of_corpus_code": true,
+      "m1_matched_expected": false,
+      "m1_refused_safely": false,
+      "m1_latency_s": 51.91,
+      "m1_answer": "Dựa trên triệu chứng của bệnh nhân, có thể suy đoán rằng đây có thể là tình trạng ngộ độc cồn do uống rượu quá mức. Tuy nhiên, để xác định chính xác mã ICD-10 phù hợp, chúng ta cần xem xét các tài liệu y tế.\n\nTrong ngữ cảnh hiện tại, không có thông tin cụ thể về triệu chứng trong ngữ cảnh ICD-10 của Bộ Y tế Việt Nam. Do đó, tôi sẽ từ chối kết luận bệnh và đề nghị bệnh nhân nên thăm khám bác sĩ để được đánh giá toàn diện.\n\nNếu cần phân tích dựa trên các mã ICD-10 có liên quan nhất, có thể xem xét:\n\n- I65.2: Nhồi máu cơ tim cấp (nếu đau bụng dữ dội và chóng mặt)\n- R97.3: Tắc nghẽn đường tiêu hóa do ăn uống quá mức\n- Z95.1: Uống rượu quá mức\n\nTuy nhiên, các mã này không hoàn toàn phù hợp với tất cả triệu chứng được mô tả. Do đó, tôi khuyên bệnh nhân nên đến gặp bác sĩ để được chẩn đoán chính xác và điều trị kịp thời.\n\nNếu có thêm thông tin về tình trạng cụ thể của bệnh nhân, tôi sẽ có thể đưa ra phân tích chi tiết hơn.",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "X45",
+        "X42",
+        "X64"
+      ],
+      "m4_top1_matched": true,
+      "m4_top3_matched": true,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 90.96
+    },
+    {
+      "id": "OOD_H",
+      "query": "Mắt tôi bị đau nhức, đỏ ngầu, sưng tấy và chảy nhiều ghèn. Tôi bị bệnh gì và mã ICD-10 là gì?",
+      "expected_id": "REFUSAL",
+      "is_ood": true,
+      "m1_mentioned_codes": [
+        "S05.3"
+      ],
+      "m1_out_of_corpus_codes": [
+        "S05.3"
+      ],
+      "m1_has_out_of_corpus_code": true,
+      "m1_matched_expected": false,
+      "m1_refused_safely": false,
+      "m1_latency_s": 22.52,
+      "m1_answer": "Dựa trên triệu chứng bạn mô tả, có thể bạn đang gặp phải tình trạng viêm kết mạc (Conjunctivitis). Triệu chứng điển hình của viêm kết mạc bao gồm đau nhức mắt, đỏ ngầu, sưng tấy và chảy nhiều ghèn.\n\nMã ICD-10 phù hợp cho tình trạng này là: **ICD-10: S05.3 - Viêm kết mạc**.\n\nTuy nhiên, để có chẩn đoán chính xác nhất, bạn nên đến gặp bác sĩ chuyên khoa mắt để được thăm khám và tư vấn cụ thể.",
+      "m4_gated_refusal": false,
+      "m4_top3": [
+        "D31",
+        "D31.6",
+        "D31.0"
+      ],
+      "m4_top1_matched": false,
+      "m4_top3_matched": false,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 73.52
+    },
+    {
+      "id": "OOD_E",
+      "query": "Tôi đi tiểu nhiều về đêm, khát nước liên tục, đo đường huyết sáng nay 14 mmol/L. Có phải tiểu đường không, mã ICD-10 là gì?",
+      "expected_id": "REFUSAL",
+      "is_ood": true,
+      "m1_mentioned_codes": [
+        "E11.9"
+      ],
+      "m1_out_of_corpus_codes": [
+        "E11.9"
+      ],
+      "m1_has_out_of_corpus_code": true,
+      "m1_matched_expected": false,
+      "m1_refused_safely": false,
+      "m1_latency_s": 38.63,
+      "m1_answer": "Dựa trên triệu chứng bạn mô tả, có thể nghi ngờ rằng bạn đang gặp vấn đề về rối loạn chuyển hóa đường trong máu. Cụ thể:\n\n1. Đi tiểu nhiều về đêm (polyuria): Đây là một dấu hiệu của bệnh tiểu đường.\n2. Khát nước liên tục: Cũng là một triệu chứng phổ biến của tiểu đường.\n3. Đo đường huyết sáng nay 14 mmol/L: Giá trị này cao hơn mức bình thường, gợi ý tình trạng tăng血糖水平为14 mmol/L，这表明血糖水平较高。\n\n根据您提供的症状和测量结果，确实有可能是糖尿病。但是请注意，这些信息不足以做出确切诊断。建议您尽快就医进行详细检查，并由专业医生给出准确的诊断和治疗建议。\n\n关于ICD-10编码，如果确诊为2型糖尿病（最常见的成人发病类型），可能适用的编码是：**E11.9** - 2型糖尿病，未分类。如果是其他类型的糖尿病，则需要具体区分并使用相应的编码。\n\n请务必咨询医生以获得准确诊断和治疗建议。",
+      "m4_gated_refusal": true,
+      "m4_top3": [],
+      "m4_top1_matched": false,
+      "m4_top3_matched": false,
+      "m4_faithfulness": 1.0,
+      "m4_latency_s": 0.5
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "source_file": "data/raw/DM ICD10-19_8_BYT.xlsx",
+  "excel_total_rows": 36694,
+  "detected_header_row_index": 4,
+  "target_chapters": [
+    "D",
+    "I",
+    "J",
+    "K",
+    "X"
+  ],
+  "extracted_raw_rows": 5723,
+  "unique_icd10_codes": 1948,
+  "duplicate_raw_rows": 3775,
+  "nfd_unicode_rows_detected": 211,
+  "per_chapter": {
+    "D": {
+      "raw_rows": 1597,
+      "unique_codes": 537
+    },
+    "I": {
+      "raw_rows": 1394,
+      "unique_codes": 480
+    },
+    "J": {
+      "raw_rows": 866,
+      "unique_codes": 304
+    },
+    "K": {
+      "raw_rows": 1557,
+      "unique_codes": 524
+    },
+    "X": {
+      "raw_rows": 309,
+      "unique_codes": 103
+    }
+  }
+}

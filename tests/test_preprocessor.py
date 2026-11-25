@@ -42,7 +42,34 @@ def test_preprocessor():
         assert sw not in tokens3, f"Thất bại: Từ dừng '{sw}' vẫn còn trong tokens"
     print("[PASS] Test 3: Loại bỏ stopwords thành công.")
 
-    print("\n[SUCCESS] TOÀN BỘ 3 BỘ KIỂM THỬ CHO PREPROCESSOR ĐỀU VƯỢT QUA 100%!")
+    # Case 4: Phân biệt khẳng định (CÓ) và phủ định (KHÔNG) kiểu NegEx
+    text4 = "tôi bị đau họng gần 3 tháng chưa khỏi; tôi không nuốt vướng, có sốt nhẹ, có ho khan"
+    res4 = prep.preprocess_query(text4)
+    assert "nuốt vướng" in res4["negated_clauses"], f"Thất bại: chưa tách phủ định 'nuốt vướng': {res4}"
+    assert "nuốt" not in res4["tokens"] and "vướng" not in res4["tokens"], f"Thất bại: token phủ định vẫn lọt vào tokens: {res4['tokens']}"
+    assert "sốt" in res4["tokens"] and "ho" in res4["tokens"], f"Thất bại: mất triệu chứng dương tính: {res4['tokens']}"
+    assert not res4["all_negated"], "Thất bại: câu vẫn có triệu chứng dương tính"
+
+    # Case 4b: Toàn bộ triệu chứng đều phủ định
+    res4b = prep.preprocess_query("tôi không bị đau đầu, không chóng mặt, không sốt")
+    assert res4b["all_negated"] is True, f"Thất bại: phải nhận diện all_negated=True: {res4b}"
+    assert len(res4b["negated_clauses"]) == 3, f"Thất bại: thiếu mệnh đề phủ định: {res4b['negated_clauses']}"
+
+    # Case 4c: Bảo toàn cụm giả-phủ định dương tính ("ho không có đờm", "không ngủ được", "có phải ... không?")
+    res4c = prep.preprocess_query("tôi không ngủ được, ho không có đờm. Có phải viêm họng không?")
+    assert not res4c["negated_clauses"], f"Thất bại: không được đánh nhầm cụm dương tính thành phủ định: {res4c['negated_clauses']}"
+    assert "mất ngủ" in res4c["cleaned_query"] and "ho khan" in res4c["cleaned_query"]
+    print("[PASS] Test 4: Phân biệt khẳng định (CÓ) vs phủ định (KHÔNG) kiểu NegEx thành công.")
+
+    # Case 5: Khôi phục dấu tiếng Việt tự động khi người dùng gõ không dấu hoàn toàn
+    res5 = prep.preprocess_query("toi bi ho khan, sot cao dot ngot, dau moi co khop")
+    assert "sốt cao đột ngột" in res5["cleaned_query"], f"Thất bại khôi phục dấu: {res5['cleaned_query']}"
+    assert "đau mỏi cơ khớp" in res5["cleaned_query"], f"Thất bại khôi phục dấu: {res5['cleaned_query']}"
+    res5_neg = prep.preprocess_query("toi khong bi dau dau, khong sot")
+    assert res5_neg["all_negated"] is True, f"Thất bại NegEx không dấu: {res5_neg}"
+    print("[PASS] Test 5: Khôi phục dấu tiếng Việt không dấu (data-driven) + NegEx thành công.")
+
+    print("\n[SUCCESS] TOÀN BỘ 5 BỘ KIỂM THỬ CHO PREPROCESSOR ĐỀU VƯỢT QUA 100%!")
 
 
 if __name__ == "__main__":

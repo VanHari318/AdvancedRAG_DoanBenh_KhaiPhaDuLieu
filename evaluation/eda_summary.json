@@ -1,0 +1,455 @@
+{
+  "n_diseases": 1948,
+  "n_chunks": 8925,
+  "n_unique_symptoms": 271,
+  "n_no_symptom_diseases": 298,
+  "avg_symptoms_per_disease": 3.05,
+  "avg_symptom_weight": 0.8074,
+  "chunk_words_mean": 75.1,
+  "chunk_words_median": 78.0,
+  "chunk_words_p95": 102.0,
+  "chapters": {
+    "D": {
+      "name": "Chương D — Bệnh máu & U lành",
+      "diseases": 537,
+      "chunks": 2756,
+      "unique_symptoms": 76,
+      "avg_symptoms": 3.89
+    },
+    "I": {
+      "name": "Chương I — Bệnh hệ tuần hoàn",
+      "diseases": 480,
+      "chunks": 2078,
+      "unique_symptoms": 71,
+      "avg_symptoms": 2.9
+    },
+    "J": {
+      "name": "Chương J — Bệnh hệ hô hấp",
+      "diseases": 304,
+      "chunks": 1361,
+      "unique_symptoms": 51,
+      "avg_symptoms": 3.44
+    },
+    "K": {
+      "name": "Chương K — Bệnh hệ tiêu hóa",
+      "diseases": 524,
+      "chunks": 2156,
+      "unique_symptoms": 64,
+      "avg_symptoms": 1.95
+    },
+    "X": {
+      "name": "Chương X — Nguyên nhân ngoại tại",
+      "diseases": 103,
+      "chunks": 574,
+      "unique_symptoms": 27,
+      "avg_symptoms": 3.89
+    }
+  },
+  "equivalence_clusters": {
+    "unique_profiles": 338,
+    "singleton_diseases": 208,
+    "ambiguous_diseases": 1442,
+    "ambiguous_ratio_pct": 74.0,
+    "max_cluster_size": 150,
+    "clusters_ge_10": 46,
+    "top_10_clusters": [
+      {
+        "size": 150,
+        "sample_ids": [
+          "I23",
+          "I23.0",
+          "I23.1",
+          "I23.2",
+          "I23.3",
+          "I23.4"
+        ],
+        "symptoms": [
+          "Hồi hộp đánh trống ngực",
+          "Khó thở nhẹ khi gắng sức",
+          "Mệt mỏi"
+        ]
+      },
+      {
+        "size": 70,
+        "sample_ids": [
+          "D15",
+          "D15.0",
+          "D15.1",
+          "D15.2",
+          "D15.7",
+          "D15.9"
+        ],
+        "symptoms": [
+          "Khối u khu trú tại chỗ",
+          "Mệt mỏi suy nhược",
+          "Sụt cân không rõ nguyên nhân",
+          "Đau tức vùng tổn thương"
+        ]
+      },
+      {
+        "size": 60,
+        "sample_ids": [
+          "D70",
+          "D71",
+          "D72",
+          "D72.0",
+          "D72.1",
+          "D72.8"
+        ],
+        "symptoms": [
+          "Hạch ngoại vi sưng to",
+          "Loét niêm mạc miệng",
+          "Nhiễm trùng tái phát liên tục",
+          "Sốt cao dai dẳng"
+        ]
+      },
+      {
+        "size": 49,
+        "sample_ids": [
+          "D55",
+          "D55.0",
+          "D55.1",
+          "D55.2",
+          "D55.3",
+          "D55.8"
+        ],
+        "symptoms": [
+          "Da xanh xao niêm mạc nhợt",
+          "Lách to",
+          "Nước tiểu sẫm màu",
+          "Vàng da vàng mắt"
+        ]
+      },
+      {
+        "size": 44,
+        "sample_ids": [
+          "D03",
+          "D03.0",
+          "D03.1",
+          "D03.2",
+          "D03.3",
+          "D03.4"
+        ],
+        "symptoms": [
+          "Bề mặt tổn thương sần sùi",
+          "Ngứa rát vùng tổn thương",
+          "Nốt ruồi tăng kích thước nhanh",
+          "Tổn thương da đổi màu sắc"
+        ]
+      },
+      {
+        "size": 39,
+        "sample_ids": [
+          "J60",
+          "J61",
+          "J62",
+          "J62.0",
+          "J62.8",
+          "J63"
+        ],
+        "symptoms": [
+          "Giảm khả năng gắng sức",
+          "Ho khan kéo dài",
+          "Khó thở tiến triển",
+          "Đau tức ngực"
+        ]
+      },
+      {
+        "size": 38,
+        "sample_ids": [
+          "I01",
+          "I01.0",
+          "I01.8",
+          "I01.9",
+          "I02",
+          "I02.0"
+        ],
+        "symptoms": [
+          "Múa giật",
+          "Sốt",
+          "Tiếng thổi ở tim",
+          "Đau di chuyển các khớp lớn"
+        ]
+      },
+      {
+        "size": 37,
+        "sample_ids": [
+          "J12",
+          "J12.0",
+          "J12.1",
+          "J12.2",
+          "J12.8",
+          "J12.9"
+        ],
+        "symptoms": [
+          "Ho kèm đờm đục",
+          "Khó thở",
+          "Sốt cao run rẩy",
+          "Đau ngực khi ho"
+        ]
+      },
+      {
+        "size": 33,
+        "sample_ids": [
+          "D50",
+          "D50.0",
+          "D50.1",
+          "D50.8",
+          "D50.9",
+          "D51"
+        ],
+        "symptoms": [
+          "Da xanh xao niêm mạc nhợt",
+          "Móng tay khô dễ gãy",
+          "Mệt mỏi hoa mắt chóng mặt",
+          "Nhịp tim nhanh khi gắng sức"
+        ]
+      },
+      {
+        "size": 31,
+        "sample_ids": [
+          "J68.1",
+          "J70.2",
+          "J70.3",
+          "J70.4",
+          "J80",
+          "J81"
+        ],
+        "symptoms": [
+          "Khó thở dữ dội",
+          "Nhịp tim nhanh",
+          "Thở nhanh nông",
+          "Tím tái môi và đầu chi"
+        ]
+      }
+    ]
+  },
+  "most_generic_symptoms": [
+    {
+      "symptom": "Mệt mỏi",
+      "df": 250,
+      "idf": 2.0516
+    },
+    {
+      "symptom": "Hồi hộp đánh trống ngực",
+      "df": 186,
+      "idf": 2.3466
+    },
+    {
+      "symptom": "Khó thở nhẹ khi gắng sức",
+      "df": 150,
+      "idf": 2.5611
+    },
+    {
+      "symptom": "Mệt mỏi suy nhược",
+      "df": 118,
+      "idf": 2.8002
+    },
+    {
+      "symptom": "Đau bụng",
+      "df": 104,
+      "idf": 2.9259
+    },
+    {
+      "symptom": "Buồn nôn",
+      "df": 100,
+      "idf": 2.9649
+    },
+    {
+      "symptom": "Sụt cân không rõ nguyên nhân",
+      "df": 94,
+      "idf": 3.0265
+    },
+    {
+      "symptom": "Khó tiêu",
+      "df": 87,
+      "idf": 3.1034
+    },
+    {
+      "symptom": "Khối u khu trú tại chỗ",
+      "df": 85,
+      "idf": 3.1266
+    },
+    {
+      "symptom": "Đau tức vùng tổn thương",
+      "df": 85,
+      "idf": 3.1266
+    },
+    {
+      "symptom": "Sốt nhẹ",
+      "df": 83,
+      "idf": 3.1502
+    },
+    {
+      "symptom": "Da xanh xao niêm mạc nhợt",
+      "df": 82,
+      "idf": 3.1623
+    },
+    {
+      "symptom": "Khó thở",
+      "df": 70,
+      "idf": 3.3195
+    },
+    {
+      "symptom": "Đau hạ sườn phải",
+      "df": 68,
+      "idf": 3.3482
+    },
+    {
+      "symptom": "Vàng da",
+      "df": 67,
+      "idf": 3.3629
+    }
+  ],
+  "most_specific_symptoms": [
+    {
+      "symptom": "Bụng to lên bất WILL",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Chán ăn",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Chảy mủ thành bụng",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Dị ứng",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Ho khạc đờm nhiều thể tích",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Ho ra máu",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Khó thở mãn tính",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Ngạt nước",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Sưng nề",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Sợ ăn",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Tiểu ít",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Táo bón kéo dài",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Vết cắn",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Đau bụng sau ăn",
+      "df": 1,
+      "idf": 7.1696
+    },
+    {
+      "symptom": "Đau hậu môn dữ dội khi đại tiện",
+      "df": 1,
+      "idf": 7.1696
+    }
+  ],
+  "overlap_matrix": {
+    "D": {
+      "D": 76,
+      "I": 0,
+      "J": 2,
+      "K": 0,
+      "X": 1
+    },
+    "I": {
+      "D": 0,
+      "I": 71,
+      "J": 4,
+      "K": 6,
+      "X": 2
+    },
+    "J": {
+      "D": 2,
+      "I": 4,
+      "J": 51,
+      "K": 2,
+      "X": 1
+    },
+    "K": {
+      "D": 0,
+      "I": 6,
+      "J": 2,
+      "K": 64,
+      "X": 5
+    },
+    "X": {
+      "D": 1,
+      "I": 2,
+      "J": 1,
+      "K": 5,
+      "X": 27
+    }
+  },
+  "jaccard_matrix": {
+    "D": {
+      "D": 1.0,
+      "I": 0.0,
+      "J": 0.016,
+      "K": 0.0,
+      "X": 0.0098
+    },
+    "I": {
+      "D": 0.0,
+      "I": 1.0,
+      "J": 0.0339,
+      "K": 0.0465,
+      "X": 0.0208
+    },
+    "J": {
+      "D": 0.016,
+      "I": 0.0339,
+      "J": 1.0,
+      "K": 0.0177,
+      "X": 0.013
+    },
+    "K": {
+      "D": 0.0,
+      "I": 0.0465,
+      "J": 0.0177,
+      "K": 1.0,
+      "X": 0.0581
+    },
+    "X": {
+      "D": 0.0098,
+      "I": 0.0208,
+      "J": 0.013,
+      "K": 0.0581,
+      "X": 1.0
+    }
+  }
+}

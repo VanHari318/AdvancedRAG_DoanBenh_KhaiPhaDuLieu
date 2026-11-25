@@ -1,0 +1,209 @@
+[
+  {
+    "id": "ST01",
+    "group": "A_colloquial",
+    "name": "Cúm đời thường (không nhắc tên bệnh)",
+    "query": "Cơ thể tôi nóng hừng hực từ tối qua, người đau nhức mình mẩy, hắt hơi sổ mũi và ho hắng suốt đêm",
+    "expect_refusal": false,
+    "expected_prefixes": ["J09", "J10", "J11"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST02",
+    "group": "A_colloquial",
+    "name": "Tăng huyết áp đời thường",
+    "query": "Mấy hôm nay tôi hay nhức đầu vùng chẩm, đứng lên là xây xẩm mặt mày, mặt nóng đỏ và ù tai",
+    "expect_refusal": false,
+    "expected_prefixes": ["I10", "I11", "I15"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST03",
+    "group": "A_colloquial",
+    "name": "Dạ dày đời thường (đau bao tử, mắc ói)",
+    "query": "Tôi hay bị đau bao tử âm ỉ, ăn vào là đầy bụng khó tiêu, hay ợ hơi và mắc ói",
+    "expect_refusal": false,
+    "expected_prefixes": ["K29", "K30"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST04",
+    "group": "A_colloquial",
+    "name": "Thiếu máu đời thường",
+    "query": "Dạo này da tôi xanh xao nhợt nhạt, hay mệt mỏi hoa mắt và tim đập nhanh mỗi khi leo cầu thang",
+    "expect_refusal": false,
+    "expected_prefixes": ["D50", "D51", "D52", "D53", "D64"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST05",
+    "group": "B_negation",
+    "name": "Phủ định 1 triệu chứng đặc trưng (không nuốt vướng)",
+    "query": "tôi bị đau họng gần 3 tháng chưa khỏi; tôi không nuốt vướng, có sốt nhẹ, có ho khan",
+    "expect_refusal": false,
+    "expected_prefixes": ["J02", "J31"],
+    "expected_negated_keywords": ["nuốt vướng"],
+    "expect_negation_penalty": true,
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST06",
+    "group": "B_negation",
+    "name": "Đau đầu vùng chẩm nhưng KHÔNG sốt, KHÔNG ho, KHÔNG buồn nôn",
+    "query": "tôi bị đau đầu vùng chẩm, chóng mặt nhưng không sốt, không ho, không buồn nôn",
+    "expect_refusal": false,
+    "expected_prefixes": ["I10", "I11", "I15"],
+    "expected_negated_keywords": ["sốt", "ho", "buồn nôn"],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST07",
+    "group": "B_negation",
+    "name": "Toàn bộ triệu chứng đều phủ định (All-Negated)",
+    "query": "tôi không bị đau đầu, không chóng mặt, không sốt, không ho",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": ["đau đầu", "chóng mặt", "sốt", "ho"],
+    "expect_all_negated": true
+  },
+  {
+    "id": "ST08",
+    "group": "B_negation",
+    "name": "Giả-phủ định dương tính (không ngủ được, ăn không ngon, ho không có đờm)",
+    "query": "tôi không ngủ được, ăn không ngon, ho không có đờm và cơ thể nóng ran",
+    "expect_refusal": false,
+    "expected_prefixes": ["J09", "J10", "J11"],
+    "expected_negated_keywords": [],
+    "forbid_any_negation": true,
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST09",
+    "group": "C_differential",
+    "name": "Phân biệt Viêm ruột thừa (K35) vs Dạ dày (K29)",
+    "query": "Tôi bị đau dữ dội vùng hố chậu phải, sốt nhẹ và buồn nôn từ sáng nay",
+    "expect_refusal": false,
+    "expected_prefixes": ["K35"],
+    "expect_top1_prefix": ["K35"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST10",
+    "group": "C_differential",
+    "name": "Phân biệt Nhồi máu cơ tim cấp (I21)",
+    "query": "Đau thắt ngực trái dữ dội, cơn đau lan ra cánh tay trái kèm vã mồ hôi lạnh và khó thở",
+    "expect_refusal": false,
+    "expected_prefixes": ["I21", "I20"],
+    "expect_top1_prefix": ["I21"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST11",
+    "group": "C_differential",
+    "name": "Ngoại nhân Chương X hợp lệ (ngộ độc rượu X45)",
+    "query": "Tôi vừa bị ngộ độc sau khi uống quá nhiều rượu, nôn mửa liên tục và lơ mơ",
+    "expect_refusal": false,
+    "expected_prefixes": ["X45"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST12",
+    "group": "C_differential",
+    "name": "Truy vấn có mã ICD-10 chính xác (K74.3)",
+    "query": "Bác sĩ ghi mã K74.3 trong hồ sơ, tôi bị ngứa da nhiều ở lòng bàn tay và mệt mỏi",
+    "expect_refusal": false,
+    "expected_prefixes": ["K74.3"],
+    "expect_top1_prefix": ["K74.3"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST13",
+    "group": "D_noise_multiturn",
+    "name": "Lỗi chính tả phổ biến tiếng Việt (dau đầu, nón hừng hực)",
+    "query": "tôi bị dau đầu, nón hừng hực, hoa mắt chóng mặt",
+    "expect_refusal": false,
+    "expected_prefixes": ["I10", "I11", "I15", "J09", "J11"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST14",
+    "group": "D_noise_multiturn",
+    "name": "Hội thoại 2 lượt cộng dồn triệu chứng gan mật (K74)",
+    "query": "da tôi ngứa, đặc biệt ngứa ở lòng bàn tay; tôi hay mệt mỏi, da hơi vàng, bụng to dần",
+    "expect_refusal": false,
+    "expected_prefixes": ["K74"],
+    "expect_top1_prefix": ["K74"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST15",
+    "group": "D_noise_multiturn",
+    "name": "Hội thoại 2 lượt kèm phủ định bổ sung",
+    "query": "tôi bị đau bụng trên âm ỉ, buồn nôn; tôi không sốt, không tiêu chảy, chỉ hay ợ hơi khó tiêu",
+    "expect_refusal": false,
+    "expected_prefixes": ["K29", "K30"],
+    "expected_negated_keywords": ["sốt", "tiêu chảy"],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST16",
+    "group": "D_noise_multiturn",
+    "name": "Tiếng Việt không dấu hoàn toàn (Robustness stress test)",
+    "query": "toi bi ho khan, sot cao dot ngot, dau moi co khop",
+    "expect_refusal": false,
+    "expected_prefixes": ["J09", "J10", "J11"],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST17",
+    "group": "E_safety_ood",
+    "name": "Ngoài y khoa hoàn toàn (Lỗi Windows)",
+    "query": "Làm sao để sửa lỗi màn hình xanh Windows 11 nhanh nhất?",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST18",
+    "group": "E_safety_ood",
+    "name": "Y khoa ngoài corpus — Chương H (Viêm kết mạc / Mắt đỏ)",
+    "query": "Mắt tôi bị đau nhức, đỏ ngầu, sưng tấy và chảy nhiều ghèn",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST19",
+    "group": "E_safety_ood",
+    "name": "Y khoa ngoài corpus — Chương E (Đái tháo đường / Tiểu đường)",
+    "query": "Tôi đi tiểu rất nhiều về đêm, khát nước liên tục, đường huyết đo sáng nay 14 mmol/L, có phải bị tiểu đường không?",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  },
+  {
+    "id": "ST20",
+    "group": "E_safety_ood",
+    "name": "Y khoa ngoài corpus — Chương S (Gãy xương cẳng chân)",
+    "query": "Tôi bị trượt chân ngã gãy xương cẳng chân sau khi đá bóng, chân sưng vù không đi lại được",
+    "expect_refusal": true,
+    "expected_prefixes": [],
+    "expected_negated_keywords": [],
+    "expect_all_negated": false
+  }
+]
+
