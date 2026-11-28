@@ -37,11 +37,11 @@ Toàn bộ các thuật toán khai phá dữ liệu cốt lõi (`MedicalPreproce
 ### 1. Ablation Study trên 50 ca Golden Testset (`data/test_dataset_50.json`)
 Đo trực tiếp trên mã nguồn sạch hiện tại (không chứa bất kỳ dòng đồng nghĩa rò rỉ tên bệnh nào):
 
-| Cấu hình | Acc@1 | Recall@3 | MRR | Độ trễ truy xuất TB (CPU) |
+| Cấu hình | Acc@1 | Recall@3 | MRR | Độ trễ truy xuất TB / Trung vị (CPU) |
 |---|---:|---:|---:|---:|
-| **M2 — Naive Dense (Vector 768-D thuần)** | 40.0% (20/50) | 54.0% (27/50) | 0.4600 | ~130 ms |
-| **M3 — Hybrid (BM25 + Dense + RRF)** | 60.0% (30/50) | 76.0% (38/50) | 0.6733 | ~140 ms |
-| **M4 — Full Advanced (Đề xuất)** | **80.0% (40/50)** | **82.0% (41/50)** | **0.8067** | **~150 ms** |
+| **M2 — Naive Dense (Vector 768-D thuần)** | 40.0% (20/50) | 54.0% (27/50) | 0.4600 | 0.360s *(median 0.104s)* |
+| **M3 — Hybrid (BM25 + Dense + RRF)** | 60.0% (30/50) | 76.0% (38/50) | 0.6733 | 0.134s *(median 0.134s)* |
+| **M4 — Full Advanced (Đề xuất)** | **80.0% (40/50)** | **82.0% (41/50)** | **0.8067** | **0.203s *(median 0.182s)*** |
 
 > **Phân tích lỗi khoa học (Clinical Ambiguity):** Trong 9 ca chưa khớp mã ICD-10 chính xác ở M4, 7 ca (`TC02, TC03, TC12, TC15, TC19, TC21, TC24`) rơi vào các nhóm bệnh mà **33 đến 60 mã ICD-10 con chia sẻ 100% cùng bộ triệu chứng & trọng số** trong dữ liệu gốc (không thể phân biệt đơn trị chỉ từ triệu chứng cơ năng mà cần chẩn đoán phân biệt & xét nghiệm cận lâm sàng).
 
@@ -103,7 +103,8 @@ KhaiPhaDuLieu/
 │   ├── run_stress_test_20.py       # Chạy Stress-Test 20 ca (--with-llm tùy chọn)
 │   ├── plot_results.py             # Sinh 3 biểu đồ PNG Ablation vào assets/charts/
 │   ├── render_diagrams.py          # Vẽ 7 sơ đồ kiến trúc & giao diện 300 DPI vào assets/diagrams/
-│   └── export_report_docx.py       # Xuất báo cáo Markdown sang Word (.docx) chuẩn A4
+│   ├── export_report_docx.py       # Xuất báo cáo Markdown sang Word (.docx) chuẩn A4
+│   └── colab_ollama_gpu_server.ipynb # (Tùy chọn) Chạy Ollama GPU T4 trên Colab cho máy không cài Ollama
 ├── docs/                           # Báo cáo BTL chuẩn học thuật (.md & .docx nhúng đủ 12 ảnh)
 ├── evaluation/                     # Báo cáo CSV/JSON/MD & nhật ký các đợt kiểm thử
 ├── assets/                         # 5 biểu đồ số liệu (charts/) + 7 sơ đồ 300 DPI (diagrams/)
@@ -118,12 +119,14 @@ KhaiPhaDuLieu/
 
 > **Lưu ý quan trọng:** Theo chuẩn Git, thư mục trọng số mô hình (`models/`, ~540 MB) và thư mục chỉ mục nhị phân (`data/index/`) không đẩy lên GitHub. Sau khi `git clone` / `git pull` lần đầu, thành viên chỉ cần chạy đúng **Bước 3 (`build_indices.py`)** một lần duy nhất để tự động tải model và dựng chỉ mục trên máy.
 
-### Bước 1: Yêu cầu môi trường & cài đặt Ollama (100% Offline)
+### Bước 1: Yêu cầu môi trường & máy chủ Ollama (chọn 1 trong 2 cách)
 - Python **3.10 – 3.12** (khuyến nghị Python 3.11 hoặc 3.12)
-- Cài đặt [Ollama](https://ollama.com) và tải mô hình nền `qwen2.5:7b` (chạy 1 lần):
+- **Cách 1 — Chạy cục bộ 100% Offline (Mặc định):** Cài đặt [Ollama](https://ollama.com) và tải mô hình `qwen2.5:7b` (1 lần):
   ```powershell
   ollama pull qwen2.5:7b
   ```
+- **Cách 2 — Không cần cài Ollama trên máy (dùng GPU T4 miễn phí trên Google Colab, ~2–4s/câu):**
+  Mở tệp [`tools/colab_ollama_gpu_server.ipynb`](tools/colab_ollama_gpu_server.ipynb) trên Google Colab (chọn **Runtime → T4 GPU → Run all**), copy URL `https://xxxx.trycloudflare.com`, rồi trên giao diện `app.py` chọn **Remote Ollama URL** và dán vào (bấm **🔌 Kiểm tra kết nối Ollama**).
 
 ### Bước 2: Tạo môi trường ảo và cài thư viện Python
 ```powershell

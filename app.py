@@ -342,9 +342,42 @@ with st.sidebar:
     )
 
     st.markdown("---")
-    st.markdown("## 🤖 Mô hình LLM cục bộ (Offline 100%)")
-    llm_base_url = st.text_input("Ollama URL", value=DEFAULT_OLLAMA_URL)
-    llm_model = st.text_input("Model Ollama", value=DEFAULT_OLLAMA_MODEL)
+    st.markdown("## 🤖 Máy chủ LLM (Ollama)")
+    ollama_mode = st.radio(
+        "Chọn địa chỉ Ollama Server:",
+        options=[
+            f"Localhost Offline ({DEFAULT_OLLAMA_URL})",
+            "Remote Ollama URL (tự nhập — vd GPU Server / Colab)",
+        ],
+        index=0,
+    )
+    if ollama_mode.startswith("Localhost"):
+        llm_base_url = DEFAULT_OLLAMA_URL
+    else:
+        custom_url = st.text_input(
+            "Nhập Ollama URL",
+            value=st.session_state.get("custom_ollama_url", ""),
+            placeholder="https://xxxx.trycloudflare.com",
+            help="Dán URL máy chủ Ollama từ xa (vd Google Colab GPU T4 hoặc máy chủ GPU nội bộ).",
+        ).strip().rstrip("/")
+        st.session_state["custom_ollama_url"] = custom_url
+        llm_base_url = custom_url or DEFAULT_OLLAMA_URL
+        if not custom_url:
+            st.caption("⚠️ Chưa nhập URL từ xa — đang tạm dùng mặc định localhost.")
+
+    llm_model = st.text_input("Model Ollama", value=DEFAULT_OLLAMA_MODEL).strip() or DEFAULT_OLLAMA_MODEL
+
+    if st.button("🔌 Kiểm tra kết nối Ollama", use_container_width=True):
+        try:
+            probe_client = OllamaClient(base_url=llm_base_url, model=llm_model, timeout=15)
+            models = probe_client.list_models()
+            has_model = any(m == llm_model or m.startswith(f"{llm_model}:") for m in models)
+            if has_model:
+                st.success(f"✅ Kết nối OK! Model `{llm_model}` đã sẵn sàng.")
+            else:
+                st.warning(f"⚠️ Đã kết nối tới server nhưng chưa thấy `{llm_model}`. Có sẵn: {', '.join(models) or '(trống)'}")
+        except Exception as exc:
+            st.error(f"❌ Không kết nối được tới `{llm_base_url}`: {exc}")
 
     st.markdown("---")
     st.markdown("### 📋 Ví dụ triệu chứng (nhấn để hỏi ngay)")
