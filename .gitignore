@@ -29,6 +29,9 @@ Thumbs.db
 *.swp
 ~$*.docx
 
-# Tài liệu tham khảo cục bộ & bản nháp không đẩy lên repo nhóm
+# Tài liệu tham khảo cục bộ & chỉ giữ file Word (.doc/.docx) trong thư mục docs/
 TaiLieuThamKhao/
-docs/DanhMuc_Prompt_HinhAnh_SoDo.md
+docs/*
+!docs/*.doc
+!docs/*.docx
+docs/~$*
